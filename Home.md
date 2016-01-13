@@ -1,1 +1,1 @@
-Welcome to the web wiki!
+Afla cum poti contribui la dezvoltarea site-ului stiinta azi accesand http://www.stiintaazi.ro/contribuie

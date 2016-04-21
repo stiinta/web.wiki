@@ -26,8 +26,21 @@ Features:
 - registered users to be able to save in their account articles they like
 - thumbs up, like, comment for each article
 - no comments for pages (just for articles)
+- 2x (or 3x) zones for ads (300x250)
+- page for articles in a category (ex: robotics, etc)
+- ability to subscribe to newsletter
+- **one language (romanian).** Nothing in other language.
+- search engine inside the portal (as smart as it can be).
 
 Access rights:
 - admin (full rights)
+- can publish articles
+- reader (can read articles and save articles in his/her account)
+- unregistered user (can comment by adding his name and email - like in a normal Wordpress blog)
+
+Technical:
+- Drupal based site (version 8 required)
+- 5000+ daily readers 
+- security and updates (plan for medium to long term)
 
 

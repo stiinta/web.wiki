@@ -9,7 +9,25 @@ On both systems there is a forum that we don't need. We don't need the forum any
 
 We can import existing content in a Wordpress system if it's needed.
 
-Design: we just need a simple but responsive design, for an online newspaper. At this moment there is a proposed design that you can see it here. http://www.github.com/stiinta/web/design
+Design: we just need a simple but responsive design, for an online newspaper. At this moment there is a proposed design that you can see it here. https://github.com/stiinta/web/tree/master/design
 
+Features:
+- ability to post articles
+- author page
+- Google Analytics (no one other included)
+- event page (for events that we organise) and event list (videoconferences, partner's events, etc) (including an event calendar)
+- partner page and partner list (with description and details, logo, way on involvement)
+- rich footer
+- contribute page (a contact form to be able to get in contact with us)
+- team page
+- contact page
+- integration with Facebook, Twitter, Youtube, Vimeo, Slideshare, Linkedin
+- login with Facebook, registered account, gmail and yahoo
+- registered users to be able to save in their account articles they like
+- thumbs up, like, comment for each article
+- no comments for pages (just for articles)
+
+Access rights:
+- admin (full rights)
 
 

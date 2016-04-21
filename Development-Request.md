@@ -1,4 +1,15 @@
 Current situation:
-**There are two websites that we want to merge. **
+- There are two websites that we want to merge in a single one. 
 
-One is made in **Joomla 1.1** (not updated from 2011 and not online anymore) - with 7000 articles. Second one is made in **CMS Made Simple** it has about 3000 articles. 
+One is made in **Joomla 1.1** (not updated from 2011 and not online anymore) - with 7000 articles. Second one is made in **CMS Made Simple** it has about 3000 articles (some of them are on both sites).
+
+We want to create an author profile to be able to display all articles of an author (ex: stiintaazi.ro/autor/adrian-buzatu)
+
+On both systems there is a forum that we don't need. We don't need the forum anymore cause we are going to create a separated project (a Science Forum), unified not just for both sites but also including other categories (ex: study abroad, etc)
+
+We can import existing content in a Wordpress system if it's needed.
+
+Design: we just need a simple but responsive design, for an online newspaper. At this moment there is a proposed design that you can see it here. http://www.github.com/stiinta/web/design
+
+
+

@@ -33,10 +33,13 @@ Features:
 - search engine inside the portal (as smart as it can be).
 
 Access rights:
-- admin (full rights)
-- can publish articles
+- super admin (full rights, analytics, can add editors, can publish article)
+- admin (full rights but no analytics, can make published articles public)
+- editor (can publish articles that are going to be moderated by admins)
 - reader (can read articles and save articles in his/her account)
 - unregistered user (can comment by adding his name and email - like in a normal Wordpress blog)
+
+Articles are published by editors and revised by admin or super admin. 
 
 Technical:
 - Drupal based site (version 8 required)

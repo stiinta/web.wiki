@@ -46,4 +46,7 @@ Technical:
 - 5000+ daily readers 
 - security and updates (plan for medium to long term)
 
+General aspect:
+- we are looking for a solution that can be easily extended on long term, at the beginning simple but functional, secure, responsive that looks nice. We are opened to suggestions.
+
 
